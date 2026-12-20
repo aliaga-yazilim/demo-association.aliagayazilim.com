@@ -1,0 +1,10 @@
+{
+  "/bagis": {
+    "destination": "/destek-ol",
+    "statusCode": 301
+  },
+  "/en/donate": {
+    "destination": "/en/support-us",
+    "statusCode": 301
+  }
+}
